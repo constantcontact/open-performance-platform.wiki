@@ -25,7 +25,7 @@ The Load Test Details report consists of 5 sections.
 
 ### 1. SLAs
 
-![Load Test SLAs](![Load Test SLAs](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-slas.png))
+![Load Test SLAs](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-slas.png)
 
 SLAs are a critical part of load testing.  They can drive whether your tests pass or fail.
 
@@ -49,7 +49,7 @@ There is also a pop-out panel on left side that will show additional test metada
 
 ### 3. Load Test Transaction Summary
 
-![Load Test Run Info](![Load Test Details Report](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-report-summary.png))
+![Load Test Details Report Transaction Summary](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-report-summary.png)
 
 The Load Test Report Summary section shows all the transactions from your test and how they performed.  If you set SLAs for your transactions, they will be reflected here.  Green is pass, orange is warning, and red is failed.  If you hover over the color you should see a message describing why it passed, failed, or had a warning.  There is also an auto detection for 
 

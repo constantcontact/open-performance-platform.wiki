@@ -9,16 +9,21 @@ To create reports from a URL, use the following syntax:
  
 ### Examples:
 Loading a simple report by id:
+
     http://opp.mycompany.com/dev/#717
 
 Loading a report with a name and an id:
+
     http://opp.mycompany.com/dev/#id:717|name:Craig's Report
 
 Loading a grouped report by regex and with a name:
+
     http://opp.mycompany.com/dev/#name:MyApp's Report|group:test_name=Regression.*&test_sub_name=visitor
+
 _tip: anything after "group:" becomes regex criteria for the test.  You can add additional fields to perform a regex on by adding an &.  The UI has a group report builder that will enable you to add as many fields as you want to build a unique group report._
 
 Loading multiple reports:
+
     http://opp.mycompany.com/dev/#717||id:710|name:Craig's Report||name:MyApp's Report|group:test_name=Regression.*
 The above URL will open 3 tabs with different reports 
 

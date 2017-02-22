@@ -1,6 +1,8 @@
 # Overview
 Open Performance Platform (O.P.P.) is performance trending and analysis platform.  OPP consists of two parts. OPP Load and OPP UX.
 
+![Open Performance Platform Reporting](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-reporting.png)
+
 ## OPP Load 
 Used for performance trending of load tests.  
 

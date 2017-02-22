@@ -25,7 +25,7 @@ The Load Test Details report consists of 5 sections.
 
 ### 1. SLAs
 
-![Load Test SLAs](![Load Test Details Report](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-slas.png))
+![Load Test SLAs](![Load Test SLAs](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-slas.png))
 
 SLAs are a critical part of load testing.  They can drive whether your tests pass or fail.
 

@@ -55,7 +55,7 @@ The Load Test Report Summary section shows all the aggregated data for transacti
 
 ### 4. Load Test Metrics vs Time charts
 
-![Load Test Details Report Load Test Metrics vs Time charts](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-report-current-run-charts.png)
+![Load Test Metrics vs Time charts](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-report-current-run-charts.png)
 
 The next section is two charts that will chart the raw test metrics over time for your test.  By selecting the drop down you can select and chart anything from min to max to errors to nth Percentile.  You can also drag with your mouse to zoom use the zoom out to return to the default view.
 

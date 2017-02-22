@@ -13,7 +13,7 @@ To view a detailed report, check the checkbox on the test row you want and click
 
 ## Load Test Details Report
 
-![Load Test Details Report](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-run-dashboard.png)
+![Load Test Details Report](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-report-whole.png)
 
 The Load Test Details report consists of 5 sections.
 

@@ -51,8 +51,25 @@ There is also a pop-out panel on left side that will show additional test metada
 
 ![Load Test Details Report Transaction Summary](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-report-summary.png)
 
-The Load Test Report Summary section shows all the transactions from your test and how they performed.  If you set SLAs for your transactions, they will be reflected here.  Green is pass, orange is warning, and red is failed.  If you hover over the color you should see a message describing why it passed, failed, or had a warning.  There is also an auto detection for 
+The Load Test Report Summary section shows all the aggregated data for transactions from your test and how they performed.  If you set SLAs for your transactions, they will be reflected here.  Green is pass, orange is warning, and red is failed.  If you hover over the color you should see a message describing why it passed, failed, or had a warning.  There is also an auto detection for standard deviation.  A standard deviation of less than 1/2 the mean is considered a pass, greater than 1/2 the mean but below the mean is a warning, and greater than the mean is a failure.
 
+### 4. Load Test Metrics vs Time charts
+
+![Load Test Details Report Load Test Metrics vs Time charts](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-report-current-run-charts.png)
+
+The next section is two charts that will chart the raw test metrics over time for your test.  By selecting the drop down you can select and chart anything from min to max to errors to nth Percentile.  You can also drag with your mouse to zoom use the zoom out to return to the default view.
+
+_TIP: You can use the pop-out icon in the top right corner of the panel to maximize these charts for better viewing._ 
+
+### 5. Load Test Trending Charts (Current Run vs Previous Runs)
+
+![Load Test Details Report Load Test Trending Charts](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-report-trend-charts.png)
+
+The final section of the report shows a fixed group of charts that show how your test compared to other tests over time.  You can double click on any data point here to drill into the on that specific date.
+
+_TIP: Click the gear icon in the panel header bar to view a table view of the data._
+
+# MISC
 
 ## URL Report Routing
 To create reports from a URL, use the following syntax:

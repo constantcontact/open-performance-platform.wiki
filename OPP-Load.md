@@ -1,3 +1,58 @@
+![OPP Load Test Trend List](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-run-dashboard.png)
+
+## Test Run List and Trending
+When first loading OPP Load, you arrive at the searchable and filterable grid of all recent test runs.  By default, all Load Test runs are auto trended.  Auto trending allows you to see how each test run compares to the previous run of that specific test.  The auto trending uses configurable trend rules like only trending by similar load tests that match the test name, application, environment, and vuser count.  These trend rules can be changed in the API settings file. See API settings for more details.
+
+![OPP Test Run Trending](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-trend.png)
+
+Searching for a test:
+To search for a test just enter some info about the test in the filter box and hit enter.
+
+Viewing a report:
+To view a detailed report, check the checkbox on the test row you want and click the View Report button.
+
+## Load Test Details Report
+
+![Load Test Details Report](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-run-dashboard.png)
+
+The Load Test Details report consists of 5 sections.
+
+1.  SLAs
+2.  Load Test Run Info
+3.  Load Test Transaction Summary
+4.  Load Test Metrics vs Time charts
+5.  Load Test Trending Charts (Current Run vs Previous Runs)
+
+### 1. SLAs
+
+![Load Test SLAs](![Load Test Details Report](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-slas.png))
+
+SLAs are a critical part of load testing.  They can drive whether your tests pass or fail.
+
+In OPP, you can set SLAs for Min, Max, Median, Avg, 75th and 90th Percentile.  You can also set a margin of error on each one to allow a little flexibility.  
+
+#### Adding SLAs
+When you first run a test you won't have any SLAs.  You can just click the SLAs drop down and click the "Import Missing SLAs" button.  This will detect all transactions from your test run and display them in the SLAs grid.  
+
+#### Setting/Modifying SLAs
+You can modify your SLAs by simply entering a number for a specific transaction in the grid.  Once you are done entering in your SLAs click the Save All button.  An SLA Group ID will be generated for you and appear.  You can then add that SLA ID to your meta data for future test runs so that test always uses those SLAs.  See CI/CD integration.
+_Tip: You can use the API to reaggregate data for that test run to properly apply SLAs to the current test run or previous test runs._
+
+#### Margin of Error %
+You can set a margin of error for each one of your SLAs.  The margin of error provides some flexibility for your SLAs.  For example, if you have an SLA of 500ms but your test produced a result of 525ms, you may not want the test to fail.  Instead setting a margin of error of 10% on that SLA will show a warning up to 550ms giving you a threshold range of an additional 50ms before your test fails.
+
+### 2. Test Run Info
+
+The load test run info section shows you information about your test like the name, description, number of vusers, duration, and a link to your CloudTest results if you ran your test through there.
+
+There is also a pop-out panel on left side that will show additional test metadata.
+
+### 3. Load Test Transaction Summary
+
+![Load Test Run Info](![Load Test Details Report](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-report-summary.png))
+
+The Load Test Report Summary section shows all the transactions from your test and how they performed.  If you set SLAs for your transactions, they will be reflected here.  Green is pass, orange is warning, and red is failed.  If you hover over the color you should see a message describing why it passed, failed, or had a warning.  There is also an auto detection for 
+
 
 ## URL Report Routing
 To create reports from a URL, use the following syntax:

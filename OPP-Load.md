@@ -1,3 +1,15 @@
+OPP Load is used for performance trending and analysis of load tests.  It was developed to be tool agnostic but currently has specific APIs that will import data from jMeter and Soasta CloudTest.  Using the API you can load data from any source you want.
+
+**Built with the following in mind:**
+
+* Load Testing Tool Agnostic
+* Automated Trending and Analysis
+* 100% API Driven
+* CD Pipeline Ready
+* Built-in Data Aggregation for Percentile Calculations
+* Interactive Charts
+* SLAs
+
 ![OPP Load Test Trend List](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-load-test-run-dashboard.png)
 
 ## Test Run List and Trending

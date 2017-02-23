@@ -24,6 +24,9 @@ To run the application:
 To create a new docker image:
 `./gradlew build buildDocker`
 
+For quick builds and skipping the tests, append `-x test` to the end of a gradle command:
+`./gradlew build buildDocker -x test`
+
 You will need to create the new docker image before you can see your changes when you run docker-compose.
 
 ## UI

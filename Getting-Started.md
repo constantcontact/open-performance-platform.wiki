@@ -6,6 +6,8 @@ Deploying the platform with docker is very easy.
 
 `docker-compose up -d`
 
+_TIP: remember to create your docker API image before running this.  See APIs below_
+
 # Developing
 Developing with the platform is easy as well.
 

@@ -12,6 +12,9 @@ Developing with the platform is easy as well.
 ## APIs
 The APIs are written in Java (Spring boot) and uses gradle as the build tool.  
 
+first, cd into the services directory
+`cd services`
+
 To build the application:
 `./gradlew clean build`
 

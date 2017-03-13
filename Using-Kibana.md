@@ -11,13 +11,13 @@ The data has been stripped a bit so it will perform better in elastic search but
 The following root level object **label** was added as metadata for the test.  
 
 
-```label: {
-   full: "env.app.page.location.browser.connection.misc",
-   environment: "stage",
-   application: "myapp",
-   page: "home",
-   location: "aws-east",
-   browser: "chrome",
-   connection: "cable",
-   misc: "additional-info-here",
-}```
+    label: {
+       full: "env.app.page.location.browser.connection.misc",
+       environment: "stage",
+       application: "myapp",
+       page: "home",
+       location: "aws-east",
+       browser: "chrome",
+       connection: "cable",
+       misc: "additional-info-here",
+   }

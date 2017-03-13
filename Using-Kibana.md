@@ -20,4 +20,4 @@ The following root level object **label** was added as metadata for the test.
        browser: "chrome",
        connection: "cable",
        misc: "additional-info-here",
-   }
+    }

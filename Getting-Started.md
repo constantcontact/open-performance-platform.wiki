@@ -65,4 +65,4 @@ To quickly get started playing with the UI, you can use our data generator to qu
 	  "minTransactionsPerLoadTest": 5,
 	  "numOfLoadTests": 5,
 	  "testNameSuffix": "-generated"
-	}' 'http://opp-svc.roving.com/loadsvc/v1/datagen'
+	}' 'http://opp-svc.mydomain.com/loadsvc/v1/datagen'

@@ -54,7 +54,9 @@ To build the app run the build.sh file in that directory.  If for some reason it
 
 OPP comes with a data generation API.  
 
-To quickly get started playing with the UI, you can use our data generator to quickly get up and running with test data.  It also also incredibly helpful for writing integration tests.
+To quickly get started playing with the UI, you can use our data generator API to quickly get up and running with test data.  Its also incredibly helpful for writing integration tests.
+
+You can use swagger (http://opp-svc.roving.com/swagger-ui.html) or use cURL
 
 	curl -X POST --header 'Content-Type: application/json' --header 'Accept: application/json' -d '{
 	  "aggregateData": true,

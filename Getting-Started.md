@@ -2,7 +2,11 @@
 Open Performance Platform - Trending and performance analysis for both server-side and client-side testing
 
 * [Deploying](#deploying)
+** [Simple Setup](#simple-setup)
+** [Deploying to a separate DB server](#deploying-to-a-separate-db-server) 
 * [Developing](#developing)
+** [APIs](#apis)
+** [UI](#ui)
 * [Generating Test Data](#generating-test-data)
 
 # Deploying
@@ -12,7 +16,7 @@ Deploying the platform with docker is very easy.
 
 _TIP: remember to create your docker API image before running this.  See APIs below_
 
-## Setting up your environment
+## Simple Setup
 
 Modify the `docker-compose.yml` file and set the environment variables for the UI and database.  
 

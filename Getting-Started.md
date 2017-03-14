@@ -1,6 +1,8 @@
 # OPP (Open Performance Platform)
 Open Performance Platform - Trending and performance analysis for both server-side and client-side testing
 
+[Deploying](#generating-test-data)
+
 # Deploying
 Deploying the platform with docker is very easy.
 

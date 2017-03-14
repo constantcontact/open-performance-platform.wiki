@@ -2,11 +2,11 @@
 Open Performance Platform - Trending and performance analysis for both server-side and client-side testing
 
 * [Deploying](#deploying)
-** [Simple Setup](#simple-setup)
-** [Deploying to a separate DB server](#deploying-to-a-separate-db-server) 
+ * [Simple Setup](#simple-setup)
+ * [Deploying to a separate DB server](#deploying-to-a-separate-db-server) 
 * [Developing](#developing)
-** [APIs](#apis)
-** [UI](#ui)
+ * [APIs](#apis)
+ * [UI](#ui)
 * [Generating Test Data](#generating-test-data)
 
 # Deploying

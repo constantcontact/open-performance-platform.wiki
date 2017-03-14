@@ -49,3 +49,20 @@ Next you will need to run the file `opp-ui/init.sh`.  This will extract EXTJS fo
 From there, you can go to this folder `opp-ui/load/dev` to see the app code.
 
 To build the app run the build.sh file in that directory.  If for some reason its not working (very likely with EXTJS as it can be a pain) try the `opp-ui/script/fixExtProject.sh` script I created.  It will essentially rebuild a new project from scratch and copy the important files over. 
+
+## Generating Test Data
+
+OPP comes with a data generation API.  
+
+To quickly get started playing with the UI, you can use our data generator to quickly get up and running with test data.  It also also incredibly helpful for writing integration tests.
+
+	curl -X POST --header 'Content-Type: application/json' --header 'Accept: application/json' -d '{
+	  "aggregateData": true,
+	  "loadTestObjOverrides": {},
+	  "maxRawDataPerLoadTest": 100,
+	  "maxTransactionsPerLoadTest": 5,
+	  "minRawDataPerLoadTest": 100,
+	  "minTransactionsPerLoadTest": 5,
+	  "numOfLoadTests": 5,
+	  "testNameSuffix": "-generated"
+	}' 'http://opp-svc.roving.com/loadsvc/v1/datagen'

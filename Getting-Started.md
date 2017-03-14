@@ -1,7 +1,9 @@
 # OPP (Open Performance Platform)
 Open Performance Platform - Trending and performance analysis for both server-side and client-side testing
 
-[Deploying](#generating-test-data)
+* [Deploying](#deploying)
+* [Developing](#developing)
+* [Generating Test Data](#generating-test-data)
 
 # Deploying
 Deploying the platform with docker is very easy.
@@ -9,6 +11,46 @@ Deploying the platform with docker is very easy.
 `docker-compose up -d`
 
 _TIP: remember to create your docker API image before running this.  See APIs below_
+
+## Setting up your environment
+
+Modify the `docker-compose.yml` file and set the environment variables for the UI and database.  
+
+        ...
+	services:
+	  	...
+	  ui:
+		...
+		environment:
+		  - SSL_CERT_INFO="C=US/ST=MA/L=Boston/O=MyOrg/OU=Performance Team/Email=craig@myteam.org"
+		  - SSL_DH_SIZE=512 #Diffie-Hellman size (increase value for higher security - slow to generate)
+		  - NGINX_HOST_UI=opp-ui.mydomain.com
+		  - NGINX_HOST_SVC=opp-svc.mydomain.com
+		  - NGINX_PORT=443
+	  mysql:
+		...
+		environment:
+		  - MYSQL_ROOT_PASSWORD=Pa$$word!
+		  - MYSQL_DATABASE=perfweb
+		  - MYSQL_USER=oppuser
+		  - MYSQL_PASSWORD=opppass
+		...
+
+The most important things here are setting the **NGINX_HOST_UI** and **NGINX_HOST_SVC** variables.  That is where you application will live.  If you are running locally, just modify your `hosts` file and add the following entry:
+
+`127.0.0.1 opp-ui.mydomain.com opp-svc.mydomain.com`
+
+## Deploying to a separate DB server
+
+Ok, so you are fancy and want separate DB server.  I understand.  We do the same here 👍 
+
+1. Remove all references of `mysql` from the docker-compose.yml
+2. Open the OPP SVC application config `opp-service/src/main/resources/application.yml` file
+3. Modify spring -> datasource property to point to your server
+4. Save and rebuild docker image
+5. Run the schema file from `opp-service/db/mysql/schema` on your database
+6. Remember to config your DB user to match the users you set in the application.yml
+7. Redeploy your environment with the changes: `docker-compose up --build`
 
 # Developing
 Developing with the platform is easy as well.

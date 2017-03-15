@@ -125,22 +125,22 @@ There is already a CloudTest integration built-in with an API to pass in all the
 
 Below is a sample CloudTest job in Jenkins. 
  
-*Cloud Test Configurations*
-Test Name
-Vuser Count
-Run Duration
-Environment
-Ramp Vuser Start
-Ramp Vuser End
-Ramp Vuser Delay
-Test Metadata
-Test Sub Name
-App Under Test
-App Version
-Test Description
-Comments
-Test Tool
-Test Tool Version
-Road Runner Configurations
-Test Data Type
-SLA Group Id
+Cloud Test Configurations:
+* Test Name
+* Vuser Count
+* Run Duration
+* Environment
+* Ramp Vuser Start
+* Ramp Vuser End
+* Ramp Vuser Delay
+* Test Metadata
+* Test Sub Name
+* App Under Test
+* App Version
+* Test Description
+* Comments
+* Test Tool
+* Test Tool Version
+* Road Runner Configurations
+* Test Data Type
+* SLA Group Id

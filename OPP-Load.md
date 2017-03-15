@@ -117,21 +117,15 @@ The above URL will open 3 tabs with different reports
  
 ## Continuous Integration process
 
-The continuous integration process is fairly simple.  Below is the flow for calling a test composition in Soasta CloudTest.
+--- Documentation is a WIP
 
- 
-There is a job builder in Jenkins that makes a call to CouchDB which stores the JSON data for all the jobs.
+You can export the data from any test and import into OPP using the API.
 
-Once the jobs are built, they will be located here:
-https://p2-qajenkins101.ad.prodcc.net/jenkins/view/%20CachedViews/view/Performance/view/Performance%20Load%20Tests/
- 
+There is already a CloudTest integration built-in with an API to pass in all the fields.  (See integrations api)
 
+Below is a sample CloudTest job in Jenkins. 
  
-Each job has a ton of configuration.  Below is a sample CloudTest job in Jenkins.
-
- 
- 
-Cloud Test Configurations
+*Cloud Test Configurations*
 Test Name
 Vuser Count
 Run Duration

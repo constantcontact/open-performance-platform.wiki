@@ -15,6 +15,8 @@ Once your data is loaded, you have a filterable grid to find your tests.
 
 Doubling clicking on a row will transition to the report.  The report includes the following:
 
+(All charts show a min to max shaded area with the trend line being configurable to either the min, max, average, or median)
+
 Chart trending TTFB, SpeedIndex, and Visually Complete
 ![](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-ux-response-time-chart.png)
 

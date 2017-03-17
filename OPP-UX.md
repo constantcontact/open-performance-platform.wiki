@@ -20,7 +20,7 @@ Chart trending TTFB, SpeedIndex, and Visually Complete
 
 Chart trending [custom user timings](http://techblog.constantcontact.com/software-development/measure-page-load-times-using-the-user-timing-api/)
 
-![](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-ux-user-timing-chart.png)
+![](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-ux-user-timings-chart.png)
 
 Test results data grid with a drill-down into the waterfall or a link to the WebPageTest run.
 

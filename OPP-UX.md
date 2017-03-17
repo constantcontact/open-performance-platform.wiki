@@ -2,7 +2,7 @@ More Docs to come...
 
 OPP UX is a reporting platform driven by Web Page Test.
 
-You can add our API call to your CD pipeline and execute any Web Page Test script and be able to quickly fail/pass your pipeline based on SLAs as well as trend your response times and [custom user timings](http://techblog.constantcontact.com/software-development/measure-page-load-times-using-the-user-timing-api/).
+You can add our API call to your CD pipeline and execute any Web Page Test script and be able to quickly pass/fail your pipeline based on SLAs as well as trend your page load times and [custom user timings](http://techblog.constantcontact.com/software-development/measure-page-load-times-using-the-user-timing-api/).
 
 
 ![](https://raw.githubusercontent.com/constantcontact/open-performance-platform/master/_wiki/images/opp-ux-full-app.png)

@@ -1,17 +1,3 @@
-SSL and certs are configured in docker-compose.
-
-    ui:
-        build: ./nginx
-        ...    
-        environment:
-        - SSL_CERT_INFO="C=US/ST=MA/L=Boston/O=MyOrg/OU=Performance Team/Email=craig@myteam.org"
-        - SSL_DH_SIZE=2048 #Diffie-Hellman size (extra ssl security - slow to generate)
-        - NGINX_HOST_UI=opp-ui.roving.com
-        - NGINX_HOST_SVC=opp-svc.roving.com
-        - NGINX_PORT=443
-
-To speed up builds, certs are cached in the `nginxCerts` data volume.
-
 # Configuring SSL
 
 There are 2 ways to configure SSL.

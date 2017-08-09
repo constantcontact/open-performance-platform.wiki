@@ -53,11 +53,16 @@ Using the Jenkins CLI is a very simple way to call our jobs remotely.
 Download CLI: https://you-jenkins-server/jnlpJars/jenkins-cli.jar
  
 ### Jenkins CLI call to start a job
-`java -jar jenkins-cli.jar -noKeyAuth -s https://your-jenkins-server/ build prod.myapp.mypage.us-east.firefox.cable -s -v -r 3`
+```
+java -jar jenkins-cli.jar -noKeyAuth -s https://your-jenkins-server/ build prod.myapp.mypage.us-east.firefox.cable -s -v -r 3
+```
  
 You can also override or pass in additional parameters using the "-p" option.  In the example below we are setting the number of runs to 10 and only doing the first view of page (fresh cache)
 Jenkins CLI call to start a job and override parameters
-`java -jar jenkins-cli.jar -noKeyAuth -s https://your-jenkins-server/ build prod.myapp.mypage.us-east.firefox.cable -s -v -r 3 -p runs=10 -p fvonly=1`
+
+```
+java -jar jenkins-cli.jar -noKeyAuth -s https://your-jenkins-server/ build prod.myapp.mypage.us-east.firefox.cable -s -v -r 3 -p runs=10 -p fvonly=1
+```
  
 ### Passing or failing your pipeline
 You may want to pass or fail your pipeline by the result of your UX performance jenkins job.  
